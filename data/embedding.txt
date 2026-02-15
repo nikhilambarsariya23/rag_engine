@@ -1,0 +1,7 @@
+Embeddings are dense vector representations of text that capture semantic meaning. Similar texts are located near each other in vector space.
+
+Cosine similarity is commonly used to measure similarity between embeddings. Higher cosine similarity indicates stronger semantic relatedness.
+
+Embedding models such as text-embedding-3-small convert text into fixed-length vectors suitable for retrieval tasks.
+
+In RAG systems, both documents and queries are converted into embeddings to enable semantic search.

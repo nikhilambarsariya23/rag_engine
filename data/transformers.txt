@@ -1,0 +1,7 @@
+Transformers are deep learning models that use self-attention mechanisms to process sequential data. Unlike RNNs, transformers process all tokens in parallel, enabling efficient training on large datasets.
+
+The attention mechanism calculates a weighted importance score between tokens. This allows the model to understand contextual relationships regardless of distance in the sequence.
+
+Transformers consist of encoder and decoder stacks. The encoder processes input tokens into contextual embeddings, while the decoder generates output tokens autoregressively.
+
+Large Language Models such as GPT are built on transformer decoder architectures. These models scale effectively with more parameters and training data.

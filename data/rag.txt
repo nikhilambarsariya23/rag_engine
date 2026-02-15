@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation. Instead of relying only on model memory, RAG retrieves relevant documents from an external knowledge base before generating a response.
+
+The process typically includes document chunking, embedding generation, vector indexing, similarity search, and prompt augmentation.
+
+RAG reduces hallucination by grounding the model's response in retrieved context. It also allows knowledge updates without retraining the model.
+
+Vector databases such as FAISS or Pinecone are commonly used for storing embeddings and performing efficient similarity search.

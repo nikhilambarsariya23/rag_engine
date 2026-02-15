@@ -1,0 +1,5 @@
+LoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning technique for large language models. Instead of updating all model parameters, LoRA injects trainable low-rank matrices into specific layers.
+
+This significantly reduces memory usage and computational cost during training. LoRA enables fine-tuning on consumer-grade hardware while maintaining strong performance.
+
+LoRA is often preferred when domain adaptation is needed but full fine-tuning is too expensive.
